@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #1c1c1c, #333);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Header title */
+header {
+    width: 100%;
+    background-color: #111;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 24px;
+    color: #00ffcc;
+    letter-spacing: 2px;
+}
+
+/* Main container */
+.container {
+    margin-top: 20px;
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Video + canvas overlay */
+.video-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+video, canvas {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Status text */
+#status {
+    margin: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+/* Start button */
+button#startButton {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #00ffcc;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+    position: relative;
+}
+
+button#startButton:hover {
+    background-color: #00d4a6;
+    transform: scale(1.05);
+}
